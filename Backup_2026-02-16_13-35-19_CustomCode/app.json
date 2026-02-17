@@ -1,0 +1,75 @@
+{
+  "expo": {
+    "name": "Route Pilot 2026",
+    "slug": "bus-driver-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#1a1a2e"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.busdriver.gps",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs access to your location to provide GPS navigation.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs access to your location to track your route.",
+        "NSMotionUsageDescription": "This app uses motion sensors to determine your heading direction."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1a1a2e"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.busdriver.gps",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyBn-wMkty87lSTdopXKJBBBFjmSnL-yNoY"
+        }
+      },
+      "navigationBar": {
+        "visible": false,
+        "backgroundColor": "#1a1a2e"
+      },
+      "statusBar": {
+        "translucent": false,
+        "backgroundColor": "#1a1a2e",
+        "barStyle": "light-content",
+        "hidden": false
+      },
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Bus Driver GPS to use your location for navigation.",
+          "locationAlwaysPermission": "Allow Bus Driver GPS to use your location for navigation.",
+          "locationWhenInUsePermission": "Allow Bus Driver GPS to use your location for navigation."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "7973b6ce-06d4-4f6b-9891-52c59f794a61"
+      }
+    }
+  }
+}
