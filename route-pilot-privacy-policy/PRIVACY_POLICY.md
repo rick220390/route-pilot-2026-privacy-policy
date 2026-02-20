@@ -111,7 +111,48 @@ Our App integrates with the following third-party services:
 ### Data Access and Deletion
 - You can request access to your personal data
 - You can request deletion of your account and associated data
-- Contact us at [contact email] for data-related requests
+- Contact us at support@routepilot2026.com for data-related requests
+
+## Data Deletion Requests
+
+### How to Request Data Deletion for Route Pilot 2026
+
+If you want to delete your personal data from Route Pilot 2026, you have the following options:
+
+#### **Option 1: Delete Data Directly in the App**
+1. **Open Route Pilot 2026** on your device
+2. **Access Route History**: Go to your saved routes section
+3. **Delete Individual Routes**: Tap the delete button next to any recorded route
+4. **Clear All Routes**: Use the "Clear All" option to remove all route history
+5. **Reset App Data**: Go to your device Settings > Apps > Route Pilot 2026 > Storage > Clear Data
+
+#### **Option 2: Request Complete Data Deletion**
+1. **Send an email** to: **support@routepilot2026.com**
+2. **Subject line**: "Data Deletion Request - Route Pilot 2026"
+3. **Include in your message**:
+   - Your request to delete all personal data
+   - Any specific data categories you want deleted
+   - Confirmation that you understand this action cannot be undone
+
+#### **What Data Will Be Deleted:**
+- ✅ **All recorded route history** stored on your device
+- ✅ **App preferences and settings** 
+- ✅ **Local navigation cache** 
+- ✅ **Performance and usage data** we may have collected
+
+#### **What Data Is Retained:**
+- **Subscription records** (required for billing/refund purposes) - retained for **7 years** as per financial regulations
+- **Aggregated/anonymized analytics** (no personal identifiers)
+
+#### **Data Deletion Timeline:**
+- **Immediate**: Local device data when you delete in app or uninstall
+- **Within 30 days**: Response to email deletion requests
+- **Subscription data**: Retained per legal requirements, then permanently deleted
+
+### **Contact for Data Deletion:**
+**Email**: support@routepilot2026.com  
+**Response time**: Within 30 days  
+**Cost**: Free of charge
 
 ## Children's Privacy
 
